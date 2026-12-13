@@ -38,12 +38,15 @@ jobs:
           --health-retries 5
 
     steps:
-      - uses: actions/checkout@v4
+      # - uses: actions/checkout@v4 # deprecated
+      - uses: actions/checkout@v7
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        # uses: actions/setup-python@v5 # deprecated
+        uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          # python-version: "3.12"
+          python-version: '3.13' # Keep your existing Python version
           cache: "pip"
           cache-dependency-path: apps/api/pyproject.toml
 
