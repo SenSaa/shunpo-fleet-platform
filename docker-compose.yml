@@ -41,4 +41,8 @@ services:
       redis:
         condition: service_healthy
     volumes:
-      - ./apps/api/app:/app/app
+      # - ./apps/api/app:/app/app
+      - ./apps/api:/app
+    # volumes:
+    #     - ./apps/api/app:/app/app
+    #     - ./apps/api/tests:/app/tests
